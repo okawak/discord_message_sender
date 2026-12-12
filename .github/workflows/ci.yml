@@ -25,7 +25,7 @@ jobs:
             .
 
       - name: Install wasm-pack
-        uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6 # v2
+        uses: taiki-e/install-action@6b1983e84476c97f6b18dcdbcd440e2c7b9cb579 # v2
         with:
           tool: wasm-pack@0.15.0
           checksum: true
