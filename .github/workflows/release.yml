@@ -72,7 +72,7 @@ jobs:
       - name: Install wasm-pack
         uses: taiki-e/install-action@72c3ce8c13229c05980c8b8d810f42bc12148908 # v2
         with:
-          tool: wasm-pack@0.15.1
+          tool: wasm-pack@0.15.2
           checksum: true
           fallback: none
 
@@ -221,7 +221,7 @@ jobs:
       - name: Install wasm-pack
         uses: taiki-e/install-action@72c3ce8c13229c05980c8b8d810f42bc12148908 # v2
         with:
-          tool: wasm-pack@0.15.1
+          tool: wasm-pack@0.15.2
           checksum: true
           fallback: none
 
